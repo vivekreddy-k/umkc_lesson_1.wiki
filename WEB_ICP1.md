@@ -48,6 +48,8 @@ In the step 5 I have added the description about my repository to make the users
 
 Created a wiki page under the name of WEB_ICP1,  where I have explained each step that I have done from creating the repository to end of the ICP guidelines.
 
+https://github.com/kasivivekkasivivek/umkc_lesson_1/wiki/WEB_ICP1
+
 ## STEP 7:- 
 
 Then I have created a branch for the main repo and then I have pull request.
