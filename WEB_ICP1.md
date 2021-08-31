@@ -44,4 +44,21 @@ In the step 5 I have added the description about my repository to make the users
 
 Created a wiki page under the name of WEB_ICP1,  where I have explained each step that I have done from creating the repository to end of the ICP guidelines.
 
+## STEP 7:- 
+
+
+## STEP 8 :- 
+
+## Step 9 :- 
+
+Then I have sync the source and documentation folder from the local machine to the remote repository to observe all the changes I made finally.
+
+![Sync both source and documentation](https://github.com/kasivivekkasivivek/umkc_lesson_1/blob/main/images/step%209.PNG)
+
+## STEP 10 :- 
+
+Finally I have done forking of the repository from external source.
+
+![Repository Fork image ](https://github.com/kasivivekkasivivek/umkc_lesson_1/blob/main/images/fork%202.PNG)
+
 
