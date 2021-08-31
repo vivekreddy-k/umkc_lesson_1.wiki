@@ -1,7 +1,11 @@
-# Welcome to the umkc_lesson_1 wiki!
+# WELCOME TO THE WEB AND MOBILE PROGRAMMING 
+## Course Name :- Web and Mobile Programming
+## coordinator Name :- Lee, Yugyung 
+## Instructor Name :- VIJAYA YERUVA
 
 Here is my first ICP (In Class Programming assignment), And I would like to explain all the steps involved from repo creation to editing my wiki page.
-My first ICP has included mainly 10 steps ,
+My first ICP has included mainly 10 steps 
+
 ## STEP 1 :- 
 
 I have installed web storm in my local machine, which is a platform for coding. How ever on the freedom of choosing the IDE, I will be using Visual Studio. Here are the supporting links( screen shot of visual studio and web storm) to show my installation process.
@@ -16,7 +20,7 @@ I am using my existing git hub (URL :-  https://github.com/kasivivekkasivivek ),
 ![Cloning of the repository into local machine created in virtual machine](https://github.com/kasivivekkasivivek/umkc_lesson_1/blob/main/images/close%20repository%20created.PNG)
 
 I have downloaded and logged in to the GitHub desktop application
---------------imagee----------------------
+
 
 
 Then I have created Source and Documentation directories in local GitHub 
@@ -27,7 +31,7 @@ Then I have created Source and Documentation directories in local GitHub
 
 Took the screen shot of the repository creation and placed them in the documentation folder of the local repository, and then I have sync it to remote repository to see the changes that I have made in local to remote git.
 
-https://github.com/kasivivekkasivivek/umkc_lesson_1/blob/main/images/step%203.PNG
+![STEP 3](https://github.com/kasivivekkasivivek/umkc_lesson_1/blob/main/images/step%203.PNG)
 
 ## STEP 4 :- 
 Then I have created a index.html file in source folder in the local machine and then I made commit to see the changes on the virtual git.
@@ -46,8 +50,16 @@ Created a wiki page under the name of WEB_ICP1,  where I have explained each ste
 
 ## STEP 7:- 
 
+Then I have created a branch for the main repo and then I have pull request.
+
+![created a branch to the main repository](https://github.com/kasivivekkasivivek/umkc_lesson_1/blob/umkc_lesson_1_branch_1/images/creating%20branch.PNG)
+
+![creating a pull request](https://github.com/kasivivekkasivivek/umkc_lesson_1/blob/umkc_lesson_1_branch_1/images/create%20pull%20request%201.PNG)
 
 ## STEP 8 :- 
+
+Then I have created a pull request in the remote repository 
+![](https://github.com/kasivivekkasivivek/umkc_lesson_1/blob/umkc_lesson_1_branch_1/images/create%20pull%20request%202.PNG)
 
 ## Step 9 :- 
 
