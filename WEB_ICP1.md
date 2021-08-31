@@ -15,6 +15,10 @@ I am using my existing git hub (URL :-  https://github.com/kasivivekkasivivek ),
 
 ![Cloning of the repository into local machine created in virtual machine](https://github.com/kasivivekkasivivek/umkc_lesson_1/blob/main/images/close%20repository%20created.PNG)
 
+I have downloaded and logged in to the GitHub desktop application
+--------------imagee----------------------
+
+
 Then I have created Source and Documentation directories in local GitHub 
 ![creation of source and documentation ](https://github.com/kasivivekkasivivek/umkc_lesson_1/blob/main/images/sorce%20documentaion%20ss.PNG)
 
@@ -31,5 +35,13 @@ Then I have created a index.html file in source folder in the local machine and 
 ![Index. html creation image ](https://github.com/kasivivekkasivivek/umkc_lesson_1/blob/main/images/create%20index%20html%20ss.PNG)
 
 ## STEP 5 :- 
+
+In the step 5 I have added the description about my repository to make the users understand about my project in few lines.
+
+![ReadMe.md description about the project](https://github.com/kasivivekkasivivek/umkc_lesson_1/blob/main/images/read%20me%20text%20ss.PNG)
+
+## STEP 6 :- 
+
+Created a wiki page under the name of WEB_ICP1,  where I have explained each step that I have done from creating the repository to end of the ICP guidelines.
 
 
